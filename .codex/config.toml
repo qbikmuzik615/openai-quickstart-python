@@ -1,0 +1,4 @@
+# Read-only official OpenAI documentation MCP.
+# No API credentials are stored here.
+[mcp_servers.openaiDeveloperDocs]
+url = "https://developers.openai.com/mcp"
